@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!--
+  =====================================================================
+  SITE — DR. CÁSSIO HENRIQUE DE PAULA LIBERATO
+  Psiquiatria, saúde mental e dependência química — atendimento online
+  =====================================================================
+  ONDE EDITAR (busque pelos comentários "EDITAR:" no arquivo):
+   - EDITAR: LINK DE AGENDAMENTO   → todos os botões "Agendar consulta"
+   - EDITAR: FOTO                  → seção "Sobre o médico"
+   - EDITAR: FORMAÇÃO / RQE        → seção "Sobre o médico"
+   - EDITAR: TELEFONE / WHATSAPP   → rodapé
+   - EDITAR: REDES SOCIAIS         → rodapé
+   - EDITAR: POLÍTICA DE PRIVACIDADE → rodapé
+   - EDITAR: DURAÇÃO DA CONSULTA   → seção "Consulta online"
+  =====================================================================
+-->
+
+<title>Dr. Cássio Henrique de Paula Liberato | Psiquiatria e Saúde Mental</title>
+<meta name="description" content="Atendimento médico online em Psiquiatria, saúde mental e avaliação relacionada ao uso de substâncias com o Dr. Cássio Henrique de Paula Liberato. CRM-MG 95.938 | CRM-RJ 52.0120973-6.">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Cássio Henrique de Paula Liberato | Psiquiatria e Saúde Mental">
+<meta property="og:description" content="Atendimento médico online em Psiquiatria, saúde mental e avaliação relacionada ao uso de substâncias.">
+<meta property="og:locale" content="pt_BR">
+<!-- EDITAR: quando houver domínio definitivo, adicionar og:url e og:image aqui -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================= TOKENS ============================= */
+  :root{
+    --bg:            #FAFAF8;
+    --surface:       #F0F6F4;
+    --surface-2:     #E6F0EC;
+    --ink:           #16262B;
+    --ink-soft:      #4A5C61;
+    --primary:       #0B4A50;
+    --primary-2:     #0E8A85;
+    --accent:        #55C1B4;
+    --accent-soft:   #CBEDE6;
+    --violet:        #6C63FF;
+    --violet-soft:   #E7E5FF;
+    --gold:          #F2A65A;
+    --gold-soft:     #FCE8D2;
+    --coral:         #FF8A73;
+    --line:          #DCE9E5;
+    --white:         #FFFFFF;
+
+    --grad-hero: linear-gradient(135deg, #0B4A50 0%, #0E8A85 55%, #55C1B4 100%);
+    --grad-primary: linear-gradient(120deg, #0E8A85 0%, #0B4A50 100%);
+    --grad-warm: linear-gradient(120deg, #F2A65A 0%, #FF8A73 100%);
+
+    --font-display:  'Fraunces', Georgia, 'Times New Roman', serif;
+    --font-body:     'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+    --radius-sm: 6px;
+    --radius-md: 14px;
+    --radius-lg: 26px;
+
+    --shadow-sm: 0 1px 2px rgba(14,58,64,0.06);
+    --shadow-md: 0 12px 32px -16px rgba(14,58,64,0.28);
+
+    --max: 1140px;
+  }
+
+  @media (prefers-reduced-motion: reduce){
+    *{ animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+
+  *,*::before,*::after{ box-sizing: border-box; }
+  html{ scroll-behavior: smooth; }
+  body{
+    margin:0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  img{ max-width:100%; display:block; }
+  a{ color: inherit; }
+  h1,h2,h3,h4{
+    font-family: var(--font-display);
+    font-weight: 500;
+    color: var(--primary);
+    line-height: 1.18;
+    margin: 0 0 0.5em;
+  }
+  p{ margin: 0 0 1em; color: var(--ink-soft); }
+  .container{ max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+  section{ padding: 96px 0; }
+  @media (max-width: 640px){ section{ padding: 64px 0; } }
+
+  .eyebrow{
+    display:inline-block;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--primary-2);
+    margin-bottom: 14px;
+  }
+
+  /* Focus visibility for accessibility */
+  a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible{
+    outline: 2px solid var(--primary-2);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  .skip-link{
+    position:absolute; left:-9999px; top:auto;
+    background: var(--primary); color:#fff; padding: 12px 20px;
+    border-radius: var(--radius-sm); z-index: 200;
+  }
+  .skip-link:focus{ left: 16px; top: 16px; }
+
+  /* ============================= BUTTONS ============================= */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:8px;
+    font-family: var(--font-body); font-weight: 600; font-size: 15.5px;
+    padding: 14px 28px;
+    border-radius: 999px;
+    text-decoration:none;
+    border: 1px solid transparent;
+    cursor:pointer;
+    transition: transform .18s ease, box-shadow .18s ease, background .18s ease, border-color .18s ease;
+  }
+  .btn-primary{
+    background: var(--grad-primary);
+    color: #fff;
+  }
+  .btn-primary:hover{ box-shadow: var(--shadow-md); transform: translateY(-1px); filter: brightness(1.06); }
+  .btn-ghost{
+    background: transparent;
+    color: var(--primary);
+    border-color: var(--line);
+  }
+  .btn-ghost:hover{ border-color: var(--primary-2); background: var(--surface); }
+
+  /* ============================= HEADER / NAV ============================= */
+  header.site{
+    position: sticky; top:0; z-index: 100;
+    background: rgba(250,250,248,0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-row{
+    display:flex; align-items:center; justify-content:space-between;
+    min-height: 96px;
+    padding: 18px 0;
+  }
+  .brand{
+    font-family: var(--font-display);
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--primary);
+    text-decoration:none;
+    letter-spacing: .01em;
+    display:block;
+    padding: 2px 0;
+  }
+  .brand small{
+    display:block;
+    font-family: var(--font-body);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: var(--primary-2);
+    margin-top: 4px;
+  }
+  nav.primary-nav ul{
+    list-style:none; display:flex; gap: 30px; margin:0; padding:0;
+  }
+  nav.primary-nav a{
+    text-decoration:none; color: var(--ink-soft); font-size: 15px; font-weight: 500;
+    padding: 6px 2px; border-bottom: 2px solid transparent;
+    transition: color .15s ease, border-color .15s ease;
+  }
+  nav.primary-nav a:hover{ color: var(--primary); border-color: var(--accent); }
+
+  .nav-cta{ display:flex; align-items:center; gap:18px; }
+
+  .menu-toggle{
+    display:none;
+    background:none; border:none; cursor:pointer;
+    width: 42px; height: 42px;
+    border-radius: var(--radius-sm);
+    align-items:center; justify-content:center;
+  }
+  .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after{
+    content:''; display:block; width: 20px; height: 2px; background: var(--primary);
+    position: relative; transition: transform .2s ease, opacity .2s ease;
+  }
+  .menu-toggle span::before{ position:absolute; top:-7px; }
+  .menu-toggle span::after{ position:absolute; top:7px; }
+  .menu-toggle[aria-expanded="true"] span{ background: transparent; }
+  .menu-toggle[aria-expanded="true"] span::before{ top:0; transform: rotate(45deg); background: var(--primary); }
+  .menu-toggle[aria-expanded="true"] span::after{ top:0; transform: rotate(-45deg); background: var(--primary); }
+
+  @media (max-width: 880px){
+    nav.primary-nav{
+      position:fixed; inset: 88px 0 auto 0;
+      background: var(--bg);
+      border-bottom: 1px solid var(--line);
+      transform: translateY(-8px);
+      opacity:0; visibility:hidden;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+      max-height: calc(100vh - 88px);
+      overflow-y:auto;
+    }
+    nav.primary-nav.open{ opacity:1; visibility:visible; transform: translateY(0); box-shadow: var(--shadow-md); }
+    nav.primary-nav ul{ flex-direction:column; gap:0; padding: 8px 24px 24px; }
+    nav.primary-nav a{ display:block; padding: 14px 4px; border-bottom: 1px solid var(--line); font-size: 16.5px; }
+    .nav-cta .btn-ghost{ display:none; }
+    .menu-toggle{ display:flex; }
+  }
+
+  /* ============================= HERO ============================= */
+  .hero{
+    padding: 76px 0 108px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-blob{
+    position:absolute;
+    border-radius: 50%;
+    filter: blur(60px);
+    z-index:0;
+    opacity: .3;
+  }
+  .hero-blob.b3{ width:220px; height:220px; top:8%; right:4%; background: radial-gradient(circle at 30% 30%, #FCE8D2, #F2A65A 75%); }
+  .hero-bg{
+    position:absolute; inset:0; z-index:0;
+    overflow:hidden;
+  }
+  .hero-bg svg{ width:100%; height:100%; display:block; }
+  .hero-bg-overlay{
+    position:absolute; inset:0; z-index:0;
+    background: linear-gradient(100deg, rgba(250,250,248,0.97) 0%, rgba(250,250,248,0.93) 34%, rgba(250,250,248,0.55) 58%, rgba(250,250,248,0.18) 78%, rgba(250,250,248,0.05) 100%);
+  }
+  .hero .container{ position:relative; z-index:1; }
+  @media (max-width: 900px){
+    .hero-bg-overlay{ background: linear-gradient(180deg, rgba(250,250,248,0.75) 0%, rgba(250,250,248,0.94) 45%, rgba(250,250,248,0.98) 100%); }
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 56px;
+    align-items:center;
+  }
+  @media (max-width: 900px){
+    .hero-grid{ grid-template-columns: 1fr; }
+    .hero{ padding: 56px 0 64px; }
+  }
+  .hero h1{
+    font-size: clamp(34px, 4.4vw, 52px);
+    margin-bottom: 18px;
+  }
+  .hero .role{
+    font-size: clamp(17px, 2vw, 20px);
+    color: var(--primary-2);
+    font-weight: 500;
+    margin-bottom: 22px;
+  }
+  .hero p.lead{
+    font-size: 17px;
+    max-width: 52ch;
+    margin-bottom: 30px;
+  }
+  .hero-meta{
+    display:flex; flex-wrap:wrap; gap: 10px 22px;
+    margin-bottom: 34px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+  .hero-meta span{ display:inline-flex; align-items:center; gap:8px; }
+  .hero-actions{ display:flex; flex-wrap:wrap; gap: 14px; }
+
+  .hero-visual{
+    position:relative;
+    aspect-ratio: 1 / 1;
+    max-width: 460px;
+    margin: 0 auto;
+  }
+  .hero-visual svg{ width:100%; height:100%; }
+  .breathing-path{
+    stroke: var(--primary-2);
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-dasharray: 1400;
+    stroke-dashoffset: 1400;
+    animation: draw 2.6s ease forwards .3s, sway 7s ease-in-out infinite 3s;
+  }
+  .breathing-path.two{ stroke: var(--accent); opacity:.7; animation-delay: .6s, 3.4s; }
+  @keyframes draw{ to{ stroke-dashoffset: 0; } }
+  @keyframes sway{
+    0%,100%{ transform: translateY(0); }
+    50%{ transform: translateY(-6px); }
+  }
+  .hero-visual .ring{ stroke: var(--line); stroke-width:1; fill:none; }
+
+  /* ============================= SECTION HEADERS ============================= */
+  .section-head{ max-width: 640px; margin-bottom: 48px; }
+  .section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+
+  /* alternating surface bands */
+  .band{ background: var(--surface); }
+  .band.violet-tint{ background: linear-gradient(180deg, var(--violet-soft) 0%, var(--bg) 100%); }
+  .band.gold-tint{ background: linear-gradient(180deg, var(--gold-soft) 0%, var(--bg) 100%); }
+
+  .section-banner{
+    border-radius: var(--radius-lg);
+    overflow:hidden;
+    margin-bottom: 48px;
+    height: 220px;
+    position:relative;
+  }
+  .section-banner svg{ width:100%; height:100%; display:block; }
+  @media (max-width: 640px){ .section-banner{ height: 160px; } }
+
+  /* ============================= CARDS ============================= */
+  .card-grid{
+    display:grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  }
+  @media (max-width: 900px){ .card-grid{ grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 620px){ .card-grid{ grid-template-columns: 1fr; } }
+
+  .card{
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 30px 26px;
+    box-shadow: var(--shadow-sm);
+    transition: box-shadow .2s ease, transform .2s ease;
+  }
+  .card:hover{ box-shadow: var(--shadow-md); transform: translateY(-2px); }
+  .card h3{ font-size: 19px; margin-bottom: 10px; }
+  .card p{ font-size: 15.5px; margin-bottom: 0; }
+  .card .icon{
+    width: 48px; height:48px; border-radius: 14px;
+    display:flex; align-items:center; justify-content:center;
+    margin-bottom: 18px; color:#fff;
+    background: var(--grad-primary);
+  }
+  .card .icon.violet{ background: linear-gradient(120deg, #6C63FF, #4A42D6); }
+  .card .icon.gold{ background: var(--grad-warm); }
+
+  /* signals list */
+  .signals-grid{
+    display:grid; grid-template-columns: repeat(2, 1fr); gap: 14px 28px;
+    list-style:none; margin: 0; padding: 0;
+  }
+  @media (max-width: 640px){ .signals-grid{ grid-template-columns: 1fr; } }
+  .signals-grid li{
+    display:flex; gap: 12px; align-items:flex-start;
+    font-size: 15.5px; color: var(--ink);
+    padding: 14px 16px;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-sm);
+  }
+  .signals-grid li svg{
+    flex:none; margin-top:1px; color:#fff;
+    background: var(--grad-primary);
+    border-radius:50%; width:22px; height:22px; padding:4px;
+  }
+
+  /* ============================= STEPS (processo real e sequencial) ============================= */
+  .steps{
+    display:grid; grid-template-columns: repeat(5, 1fr); gap: 18px;
+    counter-reset: step;
+  }
+  @media (max-width: 980px){ .steps{ grid-template-columns: repeat(2, 1fr);} }
+  @media (max-width: 560px){ .steps{ grid-template-columns: 1fr; } }
+  .step{
+    position:relative;
+    background: var(--white);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-md);
+    padding: 26px 20px 22px;
+  }
+  .step{ box-shadow: var(--shadow-sm); }
+  .step .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width: 32px; height:32px; border-radius:50%;
+    background: var(--grad-primary); color:#fff;
+    font-family: var(--font-display); font-size: 14px;
+    margin-bottom: 14px;
+  }
+  .step:nth-child(2) .num{ background: linear-gradient(120deg, #6C63FF, #4A42D6); }
+  .step:nth-child(4) .num{ background: var(--grad-warm); }
+  .step h4{ font-size: 15.5px; margin-bottom:6px; color: var(--primary); }
+  .step p{ font-size: 14px; margin-bottom:0; }
+
+  /* ============================= PLACEHOLDER TAG ============================= */
+  .fill{
+    display:inline-block;
+    background: #FBF3E3;
+    color: #8A6417;
+    border: 1px dashed #D9B968;
+    border-radius: var(--radius-sm);
+    padding: 2px 9px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+
+  /* ============================= ABOUT ============================= */
+  .about-grid{
+    display:grid; grid-template-columns: 320px 1fr; gap: 56px; align-items:start;
+  }
+  @media (max-width: 820px){ .about-grid{ grid-template-columns: 1fr; } }
+  .photo-frame{
+    aspect-ratio: 4/5;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(160deg, var(--violet-soft) 0%, var(--accent-soft) 55%, var(--gold-soft) 100%);
+    border: 1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    text-align:center; padding: 28px;
+    color: var(--primary-2);
+    font-size: 14.5px;
+    font-weight: 600;
+  }
+  .credentials{ list-style:none; margin: 18px 0 0; padding:0; }
+  .credentials li{
+    display:flex; justify-content:space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid var(--line);
+    font-size: 15px;
+  }
+  .credentials li span:first-child{ color: var(--ink-soft); }
+  .credentials li span:last-child{ font-weight: 600; color: var(--primary); text-align:right; }
+
+  /* ============================= NOTICE ============================= */
+  .notice{
+    display:flex; gap: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--primary-2);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    font-size: 14.5px;
+    color: var(--ink);
+  }
+  .notice svg{ flex:none; color: var(--primary-2); margin-top:2px; }
+  .notice p{ margin:0; color: var(--ink); }
+
+  /* ============================= CTA BAND ============================= */
+  .cta-band{
+    background: var(--grad-hero);
+    color: #fff;
+    border-radius: var(--radius-lg);
+    padding: 56px 48px;
+    display:flex; align-items:center; justify-content:space-between;
+    gap: 32px; flex-wrap:wrap;
+    position:relative;
+    overflow:hidden;
+  }
+  .cta-band::before{
+    content:'';
+    position:absolute; width:280px; height:280px; border-radius:50%;
+    background: radial-gradient(circle, rgba(242,166,90,0.35), transparent 70%);
+    top:-100px; right:-60px;
+  }
+  .cta-band > *{ position:relative; z-index:1; }
+  .cta-band h2{ color:#fff; margin-bottom:8px; font-size: 28px; }
+  .cta-band p{ color: rgba(255,255,255,0.78); margin:0; max-width: 46ch; }
+  .cta-band .btn-primary{ background:#fff; color: var(--primary); }
+  .cta-band .btn-primary:hover{ background: var(--surface); }
+  @media (max-width: 640px){ .cta-band{ padding: 38px 26px; } }
+
+  /* ============================= FOOTER ============================= */
+  footer.site{
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+    padding: 64px 0 32px;
+    font-size: 14.5px;
+    color: var(--ink-soft);
+  }
+  .footer-grid{
+    display:grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px;
+    margin-bottom: 40px;
+  }
+  @media (max-width: 760px){ .footer-grid{ grid-template-columns: 1fr; gap: 32px; } }
+  .footer-grid h4{
+    font-family: var(--font-body); font-size: 13px; font-weight:700;
+    letter-spacing: .06em; text-transform: uppercase; color: var(--primary);
+    margin-bottom: 16px;
+  }
+  .footer-grid ul{ list-style:none; margin:0; padding:0; }
+  .footer-grid li{ margin-bottom: 10px; }
+  .footer-grid a{ text-decoration:none; color: var(--ink-soft); }
+  .footer-grid a:hover{ color: var(--primary); }
+  .footer-bottom{
+    border-top: 1px solid var(--line);
+    padding-top: 24px;
+    display:flex; justify-content:space-between; gap: 16px; flex-wrap:wrap;
+    font-size: 13px;
+  }
+  .disclaimer{
+    font-size: 13px; color: var(--ink-soft); max-width: 62ch; margin-bottom: 18px;
+  }
+
+  /* ============================= SCROLL REVEAL ============================= */
+  .reveal{
+    opacity: 0; transform: translateY(18px);
+    transition: opacity .7s ease, transform .7s ease;
+  }
+  .reveal.in{ opacity:1; transform: translateY(0); }
+
+  /* ============================= VISUALLY HIDDEN ============================= */
+  .vh{
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================= HEADER ============================= -->
+<header class="site">
+  <div class="container nav-row">
+    <a class="brand" href="#inicio">
+      Dr. Cássio Liberato
+      <small>Psiquiatria &amp; Saúde Mental</small>
+    </a>
+
+    <nav class="primary-nav" id="primaryNav" aria-label="Navegação principal">
+      <ul>
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#psiquiatria">Psiquiatria</a></li>
+        <li><a href="#dependencia-quimica">Dependência química</a></li>
+        <li><a href="#consulta-online">Consulta online</a></li>
+        <li><a href="#sobre">Sobre o médico</a></li>
+        <li><a href="#agendamento">Agendamento</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-cta">
+      <a class="btn btn-ghost" href="#agendamento">Entre em contato</a>
+      <!-- EDITAR: LINK DE AGENDAMENTO -->
+      <a class="btn btn-primary" href="[INSERIR LINK DE AGENDAMENTO]">Agendar consulta</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menu de navegação">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true">
+      <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+        <defs>
+          <linearGradient id="roomWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#F0F6F4"/>
+            <stop offset="100%" stop-color="#E6F0EC"/>
+          </linearGradient>
+          <linearGradient id="roomLight" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FCE8D2" stop-opacity=".9"/>
+            <stop offset="100%" stop-color="#FCE8D2" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="roomFloor" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#D9C4A3"/>
+            <stop offset="100%" stop-color="#C9AF88"/>
+          </linearGradient>
+        </defs>
+
+        <!-- parede -->
+        <rect x="0" y="0" width="1600" height="900" fill="url(#roomWall)"></rect>
+
+        <!-- piso -->
+        <rect x="0" y="640" width="1600" height="260" fill="url(#roomFloor)" opacity=".55"></rect>
+
+        <!-- janela com luz -->
+        <rect x="1080" y="60" width="420" height="560" rx="10" fill="#FFFFFF" opacity=".5"></rect>
+        <rect x="1080" y="60" width="420" height="560" rx="10" fill="url(#roomLight)"></rect>
+        <rect x="1080" y="60" width="420" height="560" rx="10" fill="none" stroke="#0B4A50" stroke-opacity=".15" stroke-width="10"></rect>
+        <line x1="1290" y1="60" x2="1290" y2="620" stroke="#0B4A50" stroke-opacity=".12" stroke-width="8"></line>
+        <line x1="1080" y1="340" x2="1500" y2="340" stroke="#0B4A50" stroke-opacity=".12" stroke-width="8"></line>
+
+        <!-- estante de livros -->
+        <rect x="60" y="120" width="560" height="520" rx="8" fill="#0B4A50" opacity=".92"></rect>
+        <g opacity=".95">
+          <!-- prateleiras -->
+          <rect x="90" y="150" width="500" height="14" fill="#0E8A85"></rect>
+          <rect x="90" y="300" width="500" height="14" fill="#0E8A85"></rect>
+          <rect x="90" y="450" width="500" height="14" fill="#0E8A85"></rect>
+          <rect x="90" y="600" width="500" height="14" fill="#0E8A85"></rect>
+
+          <!-- livros fileira 1 -->
+          <rect x="100" y="170" width="22" height="120" fill="#55C1B4"></rect>
+          <rect x="126" y="180" width="18" height="110" fill="#F2A65A"></rect>
+          <rect x="148" y="165" width="24" height="125" fill="#6C63FF"></rect>
+          <rect x="176" y="185" width="18" height="105" fill="#FF8A73"></rect>
+          <rect x="198" y="172" width="20" height="118" fill="#FCE8D2"></rect>
+          <rect x="222" y="178" width="18" height="112" fill="#55C1B4"></rect>
+          <rect x="244" y="168" width="22" height="122" fill="#E7E5FF"></rect>
+          <rect x="270" y="182" width="18" height="108" fill="#F2A65A"></rect>
+
+          <!-- livros fileira 2 -->
+          <rect x="100" y="320" width="20" height="120" fill="#6C63FF"></rect>
+          <rect x="124" y="330" width="24" height="110" fill="#FCE8D2"></rect>
+          <rect x="152" y="315" width="18" height="125" fill="#55C1B4"></rect>
+          <rect x="174" y="325" width="22" height="115" fill="#FF8A73"></rect>
+          <rect x="200" y="318" width="20" height="122" fill="#E7E5FF"></rect>
+          <rect x="224" y="332" width="18" height="108" fill="#0E8A85"></rect>
+          <rect x="246" y="322" width="24" height="118" fill="#F2A65A"></rect>
+
+          <!-- livros fileira 3 -->
+          <rect x="100" y="470" width="22" height="120" fill="#F2A65A"></rect>
+          <rect x="126" y="480" width="18" height="110" fill="#55C1B4"></rect>
+          <rect x="148" y="465" width="24" height="125" fill="#FF8A73"></rect>
+          <rect x="176" y="478" width="20" height="112" fill="#6C63FF"></rect>
+          <rect x="200" y="472" width="18" height="118" fill="#FCE8D2"></rect>
+          <rect x="222" y="482" width="22" height="108" fill="#0E8A85"></rect>
+        </g>
+
+        <!-- poltrona -->
+        <g transform="translate(700,470)">
+          <ellipse cx="120" cy="230" rx="150" ry="24" fill="#0B4A50" opacity=".12"></ellipse>
+          <rect x="0" y="60" width="240" height="130" rx="26" fill="#0E8A85"></rect>
+          <rect x="-16" y="70" width="50" height="150" rx="20" fill="#0B4A50"></rect>
+          <rect x="206" y="70" width="50" height="150" rx="20" fill="#0B4A50"></rect>
+          <rect x="10" y="-20" width="220" height="110" rx="30" fill="#55C1B4"></rect>
+        </g>
+
+        <!-- planta -->
+        <g transform="translate(980,560)">
+          <rect x="0" y="90" width="70" height="60" rx="10" fill="#0B4A50"></rect>
+          <path d="M35,90 C10,40 20,10 35,-10" stroke="#55C1B4" stroke-width="6" fill="none" stroke-linecap="round"></path>
+          <path d="M35,90 C55,50 55,20 35,-10" stroke="#0E8A85" stroke-width="6" fill="none" stroke-linecap="round"></path>
+          <path d="M35,80 C8,60 -10,40 -18,15" stroke="#55C1B4" stroke-width="6" fill="none" stroke-linecap="round"></path>
+          <path d="M35,80 C62,60 80,40 88,15" stroke="#0E8A85" stroke-width="6" fill="none" stroke-linecap="round"></path>
+        </g>
+
+        <!-- tapete -->
+        <ellipse cx="500" cy="760" rx="380" ry="60" fill="#6C63FF" opacity=".12"></ellipse>
+      </svg>
+    </div>
+    <div class="hero-bg-overlay" aria-hidden="true"></div>
+    <div class="hero-blob b3" aria-hidden="true"></div>
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Atendimento médico online</p>
+        <h1>Dr. Cássio Henrique de Paula Liberato</h1>
+        <p class="role">Psiquiatria, saúde mental e dependência química</p>
+        <p class="lead">
+          Um espaço de escuta médica cuidadosa, para quem busca compreender melhor o que sente
+          e encontrar, com clareza e respeito ao próprio tempo, um caminho de cuidado possível.
+        </p>
+
+        <div class="hero-meta">
+          <span>Atendimento 100% online</span>
+          <span>CRM-MG 95.938</span>
+          <span>CRM-RJ 52.0120973-6</span>
+        </div>
+
+        <div class="hero-actions">
+          <!-- EDITAR: LINK DE AGENDAMENTO -->
+          <a class="btn btn-primary" href="[INSERIR LINK DE AGENDAMENTO]">Agendar consulta</a>
+          <a class="btn btn-ghost" href="#consulta-online">Conheça o atendimento</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 400 400" role="img" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="heroCardGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0E8A85"/>
+              <stop offset="100%" stop-color="#0B4A50"/>
+            </linearGradient>
+            <linearGradient id="heroCardGrad2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F2A65A"/>
+              <stop offset="100%" stop-color="#FF8A73"/>
+            </linearGradient>
+          </defs>
+          <circle class="ring" cx="200" cy="200" r="175"></circle>
+          <circle cx="200" cy="200" r="150" fill="#E7E5FF" opacity=".55"></circle>
+          <rect x="70" y="130" width="185" height="130" rx="22" fill="url(#heroCardGrad)"></rect>
+          <rect x="150" y="205" width="150" height="105" rx="20" fill="#FFFFFF" stroke="var(--line)"></rect>
+          <circle cx="185" cy="245" r="26" fill="url(#heroCardGrad2)"></circle>
+          <path class="breathing-path" d="M40,220 C90,140 130,300 180,200 C230,100 270,300 320,190 C345,150 355,210 365,200"></path>
+          <path class="breathing-path two" d="M40,180 C90,260 130,100 180,200 C230,300 270,100 320,210 C345,250 355,190 365,200"></path>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= PSIQUIATRIA ============================= -->
+  <section id="psiquiatria" class="band">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Psiquiatria</p>
+        <h2>Avaliação e acompanhamento em saúde mental</h2>
+        <p>
+          Uma avaliação psiquiátrica pode ajudar a compreender o que está acontecendo,
+          organizar as possibilidades de cuidado e acompanhar a evolução ao longo do tempo,
+          sempre a partir da história de cada pessoa.
+        </p>
+      </div>
+
+      <div class="section-banner reveal" aria-hidden="true">
+        <svg viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="psiBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0B4A50"/>
+              <stop offset="100%" stop-color="#0E8A85"/>
+            </linearGradient>
+            <linearGradient id="psiWave" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#55C1B4" stop-opacity="0"/>
+              <stop offset="50%" stop-color="#55C1B4" stop-opacity=".9"/>
+              <stop offset="100%" stop-color="#55C1B4" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <rect width="1100" height="220" fill="url(#psiBg)"></rect>
+          <circle cx="960" cy="40" r="140" fill="#F2A65A" opacity=".18"></circle>
+          <circle cx="90" cy="200" r="110" fill="#6C63FF" opacity=".22"></circle>
+          <path d="M0,150 C150,110 300,190 450,140 C600,90 750,170 900,120 C1000,90 1050,110 1100,100" stroke="url(#psiWave)" stroke-width="3" fill="none"></path>
+          <path d="M0,110 C150,150 300,70 450,110 C600,150 750,80 900,120 C1000,140 1050,120 1100,130" stroke="#FFFFFF" stroke-opacity=".25" stroke-width="2" fill="none"></path>
+          <circle cx="230" cy="112" r="7" fill="#FFFFFF" opacity=".9"></circle>
+          <circle cx="560" cy="96" r="5" fill="#F2A65A"></circle>
+          <circle cx="820" cy="128" r="6" fill="#FFFFFF" opacity=".7"></circle>
+        </svg>
+      </div>
+
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Avaliação psiquiátrica</h3>
+          <p>Escuta clínica cuidadosa para compreender sintomas, contexto de vida e história pessoal e familiar, quando pertinente.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon violet" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 1116 0"/><path d="M4 12v5a2 2 0 002 2h1v-6H4z"/><path d="M20 12v5a2 2 0 01-2 2h-1v-6h3z"/></svg>
+          </div>
+          <h3>Acompanhamento médico</h3>
+          <p>Quando clinicamente indicado, o cuidado pode se estender ao longo do tempo, com ajustes conforme a evolução do quadro.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="icon gold" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M3 12h18" stroke-linecap="round"/><circle cx="12" cy="12" r="9"/></svg>
+          </div>
+          <h3>Avaliação individualizada</h3>
+          <p>Cada pessoa é única. Em determinadas situações, o mesmo sintoma pode ter origens e significados diferentes.</p>
+        </article>
+      </div>
+
+      <div style="margin-top:28px;" class="notice reveal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+        <p>
+          Este site tem caráter informativo. Sintomas isolados não indicam, por si só, um diagnóstico —
+          essa definição depende sempre de uma avaliação médica individualizada.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= DEPENDÊNCIA QUÍMICA ============================= -->
+  <section id="dependencia-quimica" class="band violet-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Dependência química</p>
+        <h2>Transtornos relacionados ao uso de substâncias</h2>
+        <p>
+          O transtorno por uso de substâncias é uma condição de saúde — não uma questão de caráter ou de força de vontade.
+          Pode envolver o uso persistente de álcool, medicamentos ou outras substâncias, com diferentes graus
+          de gravidade e impacto na vida de cada pessoa.
+        </p>
+      </div>
+
+      <div class="section-banner reveal" aria-hidden="true">
+        <svg viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="depBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#6C63FF"/>
+              <stop offset="100%" stop-color="#0B4A50"/>
+            </linearGradient>
+          </defs>
+          <rect width="1100" height="220" fill="url(#depBg)"></rect>
+          <circle cx="140" cy="60" r="120" fill="#FFFFFF" opacity=".08"></circle>
+          <circle cx="980" cy="170" r="150" fill="#55C1B4" opacity=".22"></circle>
+          <g opacity=".9">
+            <path d="M180,170 C260,60 340,60 420,170" stroke="#F2A65A" stroke-width="3" fill="none" stroke-linecap="round"></path>
+            <path d="M420,170 C500,60 580,60 660,170" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" fill="none" stroke-linecap="round"></path>
+            <path d="M660,170 C740,60 820,60 900,170" stroke="#55C1B4" stroke-width="3" fill="none" stroke-linecap="round"></path>
+          </g>
+          <circle cx="180" cy="170" r="6" fill="#fff"></circle>
+          <circle cx="420" cy="170" r="6" fill="#fff"></circle>
+          <circle cx="660" cy="170" r="6" fill="#fff"></circle>
+          <circle cx="900" cy="170" r="6" fill="#fff"></circle>
+        </svg>
+      </div>
+
+      <h3 class="reveal" style="font-size:19px; margin-bottom:18px;">Situações que podem justificar uma avaliação</h3>
+      <ul class="signals-grid reveal">
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Dificuldade para reduzir ou interromper o uso
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Prejuízos no trabalho ou nos relacionamentos
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Sensação de perda de controle sobre o consumo
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Uso mantido apesar de consequências negativas
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Sintomas físicos ou emocionais relacionados ao uso
+        </li>
+        <li>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 6L9 17l-5-5"/></svg>
+          Recaídas ou sofrimento associado ao consumo
+        </li>
+      </ul>
+
+      <div style="height:56px;"></div>
+
+      <div class="card-grid reveal">
+        <article class="card">
+          <h3>Avaliação individualizada</h3>
+          <p>
+            Cada pessoa tem uma história, um padrão de uso, um contexto familiar e condições clínicas próprias.
+            A avaliação médica considera o indivíduo de forma integral, não apenas o sintoma isolado.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Possibilidades terapêuticas</h3>
+          <p>
+            O cuidado pode incluir diferentes estratégias, conforme a avaliação médica e as necessidades
+            individuais de cada pessoa — não existe um caminho único aplicável a todos.
+          </p>
+        </article>
+
+        <article class="card">
+          <h3>Atendimento online</h3>
+          <p>
+            A consulta online pode ser realizada quando for clinicamente adequada, respeitando as
+            limitações da modalidade remota diante de cada situação.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CONSULTA ONLINE ============================= -->
+  <section id="consulta-online" class="band gold-tint">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Consulta online</p>
+        <h2>Como funciona o atendimento</h2>
+        <p>O fluxo de atendimento foi pensado para ser simples e transparente, do agendamento ao acompanhamento.</p>
+      </div>
+
+      <div class="section-banner reveal" aria-hidden="true">
+        <svg viewBox="0 0 1100 220" preserveAspectRatio="xMidYMid slice" role="img" aria-hidden="true">
+          <defs>
+            <linearGradient id="conBg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#F2A65A"/>
+              <stop offset="100%" stop-color="#0B4A50"/>
+            </linearGradient>
+          </defs>
+          <rect width="1100" height="220" fill="url(#conBg)"></rect>
+          <circle cx="980" cy="50" r="130" fill="#FFFFFF" opacity=".12"></circle>
+          <rect x="70" y="70" width="150" height="90" rx="16" fill="#FFFFFF" opacity=".92"></rect>
+          <circle cx="115" cy="115" r="18" fill="#0E8A85"></circle>
+          <rect x="260" y="90" width="150" height="60" rx="30" fill="#6C63FF" opacity=".85"></rect>
+          <rect x="470" y="70" width="150" height="90" rx="16" fill="#FFFFFF" opacity=".92"></rect>
+          <path d="M115,115 L150,115" stroke="#fff" stroke-width="0"></path>
+          <path d="M230,115 C245,115 245,115 255,115" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"></path>
+          <path d="M420,115 C440,115 450,115 465,115" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"></path>
+          <circle cx="545" cy="115" r="18" fill="#F2A65A"></circle>
+          <rect x="700" y="90" width="330" height="60" rx="30" fill="#FFFFFF" opacity=".16"></rect>
+          <path d="M640,115 C665,115 675,115 690,115" stroke="#FFFFFF" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round"></path>
+        </svg>
+      </div>
+
+      <div class="steps reveal">
+        <div class="step">
+          <span class="num">1</span>
+          <h4>Agendamento</h4>
+          <p>Você escolhe um horário disponível através do link de agendamento.</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h4>Orientações</h4>
+          <p>Recebimento das orientações necessárias para a consulta online.</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h4>Consulta</h4>
+          <p>Realização da consulta por meio digital, em horário combinado.</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <h4>Avaliação médica</h4>
+          <p>Escuta clínica e avaliação conduzidas pelo médico durante o atendimento.</p>
+        </div>
+        <div class="step">
+          <span class="num">5</span>
+          <h4>Acompanhamento</h4>
+          <p>Definição de orientações e, quando indicado, continuidade do cuidado.</p>
+        </div>
+      </div>
+
+      <div style="height:56px;"></div>
+
+      <div class="card-grid reveal">
+        <article class="card">
+          <h3>Duração</h3>
+          <!-- EDITAR: DURAÇÃO DA CONSULTA -->
+          <p>Duração prevista: <span class="fill">[INSERIR DURAÇÃO DA CONSULTA]</span></p>
+        </article>
+
+        <article class="card">
+          <h3>Requisitos</h3>
+          <p>Conexão estável à internet, dispositivo com câmera e áudio, e um ambiente adequado para a consulta.</p>
+        </article>
+
+        <article class="card">
+          <h3>Privacidade</h3>
+          <p>Recomenda-se realizar a consulta em local reservado e silencioso, garantindo maior conforto e privacidade.</p>
+        </article>
+      </div>
+
+      <div style="margin-top:32px;" class="notice reveal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z"/></svg>
+        <p>Em situações de urgência ou emergência, procure imediatamente um serviço de atendimento presencial adequado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SOBRE O MÉDICO ============================= -->
+  <section id="sobre">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Sobre o médico</p>
+        <h2>Dr. Cássio Henrique de Paula Liberato</h2>
+      </div>
+
+      <div class="about-grid reveal">
+        <!-- EDITAR: FOTO -->
+        <div class="photo-frame">
+          [INSERIR FOTO PROFISSIONAL DO MÉDICO]
+        </div>
+
+        <div>
+          <p>
+            Espaço reservado para uma apresentação profissional breve do Dr. Cássio Henrique de Paula Liberato,
+            com foco em Psiquiatria, saúde mental e dependência química.
+          </p>
+
+          <!-- EDITAR: FORMAÇÃO / QUALIFICAÇÕES / RQE -->
+          <ul class="credentials">
+            <li><span>Formação</span><span class="fill">[INSERIR FORMAÇÃO]</span></li>
+            <li><span>Qualificações</span><span class="fill">[INSERIR QUALIFICAÇÕES]</span></li>
+            <li><span>CRM-MG</span><span>95.938</span></li>
+            <li><span>CRM-RJ</span><span>52.0120973-6</span></li>
+            <li><span>RQE</span><span class="fill">[INSERIR RQE, SE HOUVER]</span></li>
+          </ul>
+
+          <p style="margin-top:22px; font-size:14px; color:var(--ink-soft);">
+            As informações acima devem ser revisadas e completadas antes da publicação do site,
+            conforme a documentação profissional do médico.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= AGENDAMENTO / CTA ============================= -->
+  <section id="agendamento" class="band">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div>
+          <h2>Pronto para agendar sua consulta?</h2>
+          <p>O agendamento é feito de forma simples, através do link abaixo.</p>
+        </div>
+        <!-- EDITAR: LINK DE AGENDAMENTO -->
+        <a class="btn btn-primary" href="[INSERIR LINK DE AGENDAMENTO]">Agendar consulta</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Dr. Cássio Liberato</h4>
+        <p style="margin-bottom:6px;">Psiquiatria, saúde mental e dependência química</p>
+        <p style="margin-bottom:6px;">CRM-MG 95.938 | CRM-RJ 52.0120973-6</p>
+        <p style="margin-bottom:0;">Atendimento 100% online</p>
+      </div>
+
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#psiquiatria">Psiquiatria</a></li>
+          <li><a href="#dependencia-quimica">Dependência química</a></li>
+          <li><a href="#consulta-online">Consulta online</a></li>
+          <li><a href="#sobre">Sobre o médico</a></li>
+          <li><a href="#agendamento">Agendamento</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <!-- EDITAR: TELEFONE -->
+          <li>Telefone: <span class="fill">[INSERIR TELEFONE]</span></li>
+          <!-- EDITAR: WHATSAPP -->
+          <li>WhatsApp: <span class="fill">[INSERIR WHATSAPP]</span></li>
+          <!-- EDITAR: REDES SOCIAIS -->
+          <li>Redes sociais: <span class="fill">[INSERIR REDES SOCIAIS]</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="disclaimer">
+      Conteúdo informativo. As informações deste site não substituem uma avaliação médica individualizada.
+    </p>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Dr. Cássio Henrique de Paula Liberato. Todos os direitos reservados.</span>
+      <!-- EDITAR: POLÍTICA DE PRIVACIDADE -->
+      <a href="[INSERIR POLÍTICA DE PRIVACIDADE]">Política de privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Ano dinâmico no rodapé
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Menu mobile
+  const menuToggle = document.getElementById('menuToggle');
+  const primaryNav = document.getElementById('primaryNav');
+  menuToggle.addEventListener('click', () => {
+    const open = primaryNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(open));
+  });
+  primaryNav.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      primaryNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Fade-in ao rolar a página
+  const revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => io.observe(el));
+  } else {
+    revealEls.forEach(el => el.classList.add('in'));
+  }
+</script>
+
+</body>
+</html>
