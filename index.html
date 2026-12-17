@@ -238,6 +238,28 @@ footer.site{background:var(--sand);border-top:1px solid var(--line);padding:56px
 <!-- EDITAR: WHATSAPP (ex.: https://wa.me/55DDDNUMERO) -->
 <a class="wa" href="https://wa.me/5531985456316">Falar no WhatsApp</a>
 <script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+  <script>
+(function(){
+  var NUM = "5531996288837", TXT = "(31) 99628-8837";
+  var MSG  = "Olá, Dr. Cássio! Vim pelo site e gostaria de agendar uma consulta.";
+  var MSGF = "Olá, Dr. Cássio! Vim pelo site e gostaria de agendar uma consulta de orientação familiar.";
+  function wa(m){ return "https://wa.me/" + NUM + "?text=" + encodeURIComponent(m); }
+
+  document.querySelectorAll("a").forEach(function(a){
+    var h = a.getAttribute("href") || "";
+    if (/^tel:\+?55/.test(h)) { a.setAttribute("href", "tel:+" + NUM); a.textContent = TXT; return; }
+    if (h.indexOf("[INSERIR LINK") === 0 || /wa\.me/.test(h) || a.classList.contains("wa") || a.classList.contains("btn-main")) {
+      a.setAttribute("href", wa(/orienta/i.test(a.textContent) ? MSGF : MSG));
+      a.setAttribute("target", "_blank");
+      a.setAttribute("rel", "noopener");
+      if (/wa\.me/.test(h) && !a.classList.contains("btn") && !a.classList.contains("wa")) a.textContent = TXT;
+    }
+  });
+
+  var p = document.querySelector("#consulta .steps li p");
+  if (p) p.textContent = "Chame no WhatsApp e combine o melhor horário.";
+})();
+</script>
 </body>
 </html>
 
